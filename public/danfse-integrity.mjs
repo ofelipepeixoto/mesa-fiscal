@@ -11,11 +11,11 @@ export const engine = {
     "sha256": "819ab7a1ff60cc4eaca8fe388acce4ec1e20f0205a8bbe5d808918d37551bd36"
   },
   "gzip": {
-    "size": 8117125,
-    "sha256": "893c156075ee9120c3072e6946c189fa73d6f551da2df0b433bc5575347862ee"
+    "size": 9068396,
+    "sha256": "a67d03869f2319ad15997cc8bf9ebb231d629f0e821c79c3e3cca4fcdcf38655"
   },
   "wasm": {
-    "size": 31777010,
-    "sha256": "3a79323590b8bb205d00a4d755a51b91380eede88db4d4277f4e0f78e5449078"
+    "size": 36277357,
+    "sha256": "ae0f3aa665851c154ed2fb2b392f48dbd919db318b8e677b5cc8bb2afd23530e"
   }
 };
